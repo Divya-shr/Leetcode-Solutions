@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## Math
 |  |
 | ------- |
@@ -1188,6 +1189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3508-implement-router](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3508-implement-router) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3934-smallest-unique-subarray](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
+| [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## Linked List
 |  |
 | ------- |
@@ -1433,6 +1435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## String Matching
 |  |
 | ------- |
