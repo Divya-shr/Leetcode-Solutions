@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0670-maximum-swap) |
 | [0710-random-pick-with-blacklist](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0710-random-pick-with-blacklist) |
 | [0728-self-dividing-numbers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0728-self-dividing-numbers) |
+| [0738-monotone-increasing-digits](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0738-monotone-increasing-digits) |
 | [0887-super-egg-drop](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [0991-broken-calculator](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0991-broken-calculator) |
@@ -649,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0670-maximum-swap) |
 | [0678-valid-parenthesis-string](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [0738-monotone-increasing-digits](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0738-monotone-increasing-digits) |
 | [0757-set-intersection-size-at-least-two](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0757-set-intersection-size-at-least-two) |
 | [0765-couples-holding-hands](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0765-couples-holding-hands) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0769-max-chunks-to-make-sorted) |
