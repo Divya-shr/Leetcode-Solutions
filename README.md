@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0887-super-egg-drop](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0887-super-egg-drop) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [0991-broken-calculator](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0991-broken-calculator) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -1200,6 +1201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0952-largest-component-size-by-common-factor](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [0997-find-the-town-judge](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0997-find-the-town-judge) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1027-longest-arithmetic-subsequence](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1048-longest-string-chain) |
 | [1090-largest-values-from-labels](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1090-largest-values-from-labels) |
@@ -1700,6 +1702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0164-maximum-gap) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
