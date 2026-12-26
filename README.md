@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4039-sum-of-decoded-numbers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## Math
 |  |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [4039-sum-of-decoded-numbers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 ## Tree
 |  |
 | ------- |
@@ -1470,6 +1472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [4039-sum-of-decoded-numbers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 ## Counting
 |  |
 | ------- |
