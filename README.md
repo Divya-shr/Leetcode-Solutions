@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3934-smallest-unique-subarray](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [4039-sum-of-decoded-numbers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 ## Tree
 |  |
@@ -649,6 +651,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3508-implement-router](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3508-implement-router) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 | [3934-smallest-unique-subarray](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Heap (Priority Queue)
@@ -839,6 +842,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
@@ -1455,6 +1459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3503-longest-palindrome-after-substring-concatenation-i](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3503-longest-palindrome-after-substring-concatenation-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3983-subsequence-after-one-replacement](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
@@ -1751,6 +1756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0952-largest-component-size-by-common-factor](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/0952-largest-component-size-by-common-factor) |
 | [2949-count-beautiful-substrings-ii](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/2949-count-beautiful-substrings-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Divya-shr/Leetcode-Solutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Enumeration
 |  |
 | ------- |
